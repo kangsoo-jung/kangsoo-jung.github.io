@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Kangsoo Jung's Homepage"
+title                    : "Kangsoo Jung"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description ""   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Kangsoo Jung"
+description              : &description "Researcher in Trustworthy AI, Privacy, Fairness and Explainability."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://kangsoo-jung.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -23,11 +23,12 @@ repository               : "kangsoo-jung/kangsoo-jung.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.PNG"
   name             : "Kangsoo Jung"
-  bio              : "Trustwhorthy AI Researcher"
+  bio              : "ENACT External Academic Chair"
   employer         : "University of Strasbourg"
-  email            : "kangsoo.jung84@gmail.com" 
+  email            : "kangsoo[dot]jung84[at]gmail[dot]com"
+  location: "Strasbourg, France"
 
   # Academic websites
   googlescholar    : "https://scholar.google.com/citations?user=v6NdDt8AAAAJ&hl=en"
