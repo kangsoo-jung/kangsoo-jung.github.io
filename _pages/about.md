@@ -1,31 +1,21 @@
 ---
+layout: researcher
+title: Trustworthy AI
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+redirect_from: [/about/, /about.html]
 ---
-I am an **External Chair at the University of Strasbourg**, working on advancing **privacy-preserving and trustworthy artificial intelligence**. My research focuses on building AI systems that are not only accurate but also **fair, explainable, and respectful of user privacy**.
+I study what AI systems reveal about the people whose data they learn from. For example, can a server identify which hospital contributed a particular scan? Can a visual explanation expose private information elsewhere on a document?
 
-I received my Ph.D degree at the Sogang University (South Korea) under the supervision of Seog Park, and worked as a postdoctoral at Sogang University and Inria Saclay(France) under the supervision of Catuscia Palamidessi.
+At ICube, I work on **privacy, fairness and explainability** in machine learning, with a focus on digital health. I am particularly interested in how privacy protections affect patients who are underrepresented in training data.
 
-## 🔬 Research Interests
+[Explore my research →](/research/)
 
-My research lies at the **Trustworthy AI**, with a particular focus on:
+## Selected publications
 
-- **Federated Learning & Privacy**: Differential privacy, decentralized learning, and privacy-utility trade-offs  
-- **Fairness & Trustworthy AI**: Ensuring equitable and robust learning in distributed and personalized settings  
-- **Explainable AI (XAI)**: Developing multimodal explanation techniques for complex AI systems, especially document understanding  
+{% include papers.html selected=true %}
 
+[All publications →](/publications/)
 
-## 🤝 Collaboration
+## Collaboration
 
-I am interested in collaborations related to:
-
-- Privacy-preserving AI  
-- Federated and decentralized learning  
-- Explainable and trustworthy AI systems  
-- AI for document understanding and multimodal data  
-
-Feel free to reach out if you are interested in collaboration or discussion.
+I welcome research collaborations and student inquiries on privacy in federated learning, explainable document AI and medical data synthesis. [Get in touch](mailto:{{ site.author.email }}).
