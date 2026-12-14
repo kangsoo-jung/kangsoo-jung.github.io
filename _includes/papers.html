@@ -1,0 +1,13 @@
+<div class="papers">
+{% assign ordered = site.data.papers | sort: "year" | reverse %}
+{% for paper in ordered %}
+{% if include.selected != true or paper.selected == true %}
+<article>
+<small>{{ paper.venue | escape }} · {{ paper.year }}</small>
+<h3>{% if paper.link %}<a href="{{ paper.link | escape }}">{{ paper.title | escape }} ↗</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+<div class="authors">{{ paper.authors | escape | replace: 'Jung, K.', '<strong>Jung, K.</strong>' }}</div>
+{% if include.selected and paper.summary %}<p>{{ paper.summary | escape }}</p>{% endif %}
+</article>
+{% endif %}
+{% endfor %}
+</div>
