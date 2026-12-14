@@ -1,13 +1,23 @@
-<div class="papers">
-{% assign ordered = site.data.papers | sort: "year" | reverse %}
-{% for paper in ordered %}
-{% if include.selected != true or paper.selected == true %}
-<article>
-<small>{{ paper.venue | escape }} · {{ paper.year }}</small>
-<h3>{% if paper.link %}<a href="{{ paper.link | escape }}">{{ paper.title | escape }} ↗</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
-<div class="authors">{{ paper.authors | escape | replace: 'Jung, K.', '<strong>Jung, K.</strong>' }}</div>
-{% if include.selected and paper.summary %}<p>{{ paper.summary | escape }}</p>{% endif %}
-</article>
+{% assign records = site.data.papers %}
+{% if site.data.scholar.size > 0 %}
+  {% assign records = records | concat: site.data.scholar %}
 {% endif %}
+{% assign ordered = records | sort: "Year" | reverse %}
+{% assign seen = "|" %}
+<div class="papers">
+{% for paper in ordered %}
+  {% assign title = paper.Title | strip %}
+  {% assign key = title | slugify | prepend: "|" | append: "|" %}
+  {% if title == "" or seen contains key %}{% continue %}{% endif %}
+  {% assign seen = seen | append: key %}
+  {% assign year = paper.Year | default: "Undated" %}
+  {% if year != current_year %}<h2>{{ year | escape }}</h2>{% assign current_year = year %}{% endif %}
+  {% assign source = site.data.papers | where: "Title", title | first %}
+  {% assign venue = paper.Publication | default: paper.Publisher | default: source.Publication %}
+  <article>
+    {% if venue and venue != "" %}<small>{{ venue | escape }}</small>{% endif %}
+    <h3>{% if source.link %}<a href="{{ source.link | escape }}">{{ title | escape }} ↗</a>{% else %}{{ title | escape }}{% endif %}</h3>
+    <div class="authors">{{ paper.Authors | escape | replace: 'Kangsoo Jung', '<strong>Kangsoo Jung</strong>' | replace: 'Jung, Kangsoo', '<strong>Jung, Kangsoo</strong>' }}</div>
+  </article>
 {% endfor %}
 </div>
