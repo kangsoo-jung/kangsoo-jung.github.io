@@ -5,11 +5,6 @@ permalink: /
 redirect_from: [/about/, /about.html]
 ---
 
-I study what AI systems reveal about the people whose data
-they learn from. For example, can a server identify which
-hospital contributed a particular scan? Can a visual
-explanation expose private information elsewhere on a document?
-
 At ICube, I work on **privacy, fairness and explainability**
 in machine learning, with a focus on digital health.
 I am particularly interested in how privacy protections
