@@ -3,6 +3,6 @@ layout: researcher
 title: Publications
 permalink: /publications/
 ---
-[Google Scholar ↗]({{ site.author.googlescholar }})
+[View my Google Scholar profile ↗]({{ site.author.googlescholar }})
 
 {% include papers.html %}

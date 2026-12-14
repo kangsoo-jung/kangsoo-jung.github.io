@@ -4,7 +4,7 @@ title: Sitemap
 permalink: /sitemap/
 ---
 - [Kangsoo Jung](/)
-- [Research](/research/)
+- [Project](/project/)
 - [Publications](/publications/)
 - [Teaching](/teaching/)
 - [CV](/cv/)
