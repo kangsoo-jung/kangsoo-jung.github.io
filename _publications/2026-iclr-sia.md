@@ -1,9 +1,9 @@
 ---
-title: "Protection against Source Inference Attacks in Federated Learning"
-collection: publications
+layout: researcher
+title: Protection against Source Inference Attacks in Federated Learning
 permalink: /publication/2026-iclr-sia
 date: 2026-04-01
-venue: "ICLR"
-paperurl: ""
-citation: "Athanasiou, A., Jung, K., Palamidessi, C. (2026). Protection against Source Inference Attacks in Federated Learning. ICLR."
 ---
+Andreas Athanasiou, Kangsoo Jung and Catuscia Palamidessi · ICLR 2026
+
+[Read the paper ↗](https://proceedings.iclr.cc/paper_files/paper/2026/hash/25e92e33ac8c35fd49f394c37f21b6da-Abstract-Conference.html)
