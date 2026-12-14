@@ -1,0 +1,61 @@
+- title: 'Metric-privacy-inspired noise calibration in federated learning: Improving convergence and preventing client inference attacks'
+  authors: Sáinz-Pardo Díaz, J., Athanasiou, A., Jung, K., Palamidessi, C., López García, Á.
+  venue: Knowledge-Based Systems
+  year: 2026
+  selected: true
+  link: https://doi.org/10.1016/j.knosys.2026.115993
+  summary: We study how the amount of noise added during federated training affects medical image classification and the privacy of participating clients.
+- title: Protection against Source Inference Attacks in Federated Learning
+  authors: Athanasiou, A., Jung, K., Palamidessi, C.
+  venue: ICLR
+  year: 2026
+  selected: true
+  link: https://proceedings.iclr.cc/paper_files/paper/2026/hash/25e92e33ac8c35fd49f394c37f21b6da-Abstract-Conference.html
+  summary: Can a server tell which participant contributed a particular training example? We study how encoding and shuffling can protect the source.
+- title: 'NeurIPS 2023 Competition: Privacy Preserving Federated Learning Document VQA'
+  authors: Tobaben, M., Souibgui, M. A., Tito, R., Jung, K., et al.
+  venue: Transactions on Machine Learning Research (TMLR)
+  year: 2025
+- title: Mitigating Membership Inference Vulnerability in IFCA
+  authors: Jung, K., Biswas, S., Palamidessi, C.
+  venue: CCS Workshop
+  year: 2025
+- title: 'DocVXQA: Context-Aware Visual Explanations for Document Question Answering'
+  authors: Souibgui, M. A., Choi, C., Barsky, A., Jung, K., Valveny, E., Karatzas, D.
+  venue: ICML
+  year: 2025
+  selected: true
+  link: https://proceedings.mlr.press/v267/souibgui25a.html
+  summary: We train a document question answering model to highlight the regions that support its answer.
+- title: Privacy-Aware Document Visual Question Answering
+  authors: Tito, R., Nguyen, K., Jung, K., et al.
+  venue: ICDAR
+  year: 2024
+- title: Causal Discovery Under Local Privacy
+  authors: Binkyte, R., Pinzón, C., Jung, K., et al.
+  venue: CLeaR
+  year: 2024
+- title: 'Advancing Personalized Federated Learning: Group Privacy, Fairness, and Beyond'
+  authors: Galli, F., Jung, K., Biswas, S., Palamidessi, C.
+  venue: SN Computer Science
+  year: 2023
+- title: Establishing the Price of Privacy in Federated Data Trading
+  authors: Jung, K., Biswas, S., Palamidessi, C.
+  venue: LNCS
+  year: 2021
+- title: An Adaptive Grid and Incentive Mechanism for Personalized Differentially Private Location Data
+  authors: Jung, K., Park, S.
+  venue: Mobile Information Systems
+  year: 2020
+- title: Sparsity Reduction Technique for Differentially Private Recommendation Systems
+  authors: Kim, T., Jung, K., Park, S.
+  venue: IEICE Transactions
+  year: 2020
+- title: 'PRIVATA: Differentially Private Data Market Framework'
+  authors: Jung, K., Lee, J., Park, S.
+  venue: CIKM
+  year: 2019
+- title: Adaptive Window Size Selection for Differentially Private Data Publishing
+  authors: Jo, G., Jung, K., Park, S.
+  venue: Journal of Advanced Transportation
+  year: 2018
