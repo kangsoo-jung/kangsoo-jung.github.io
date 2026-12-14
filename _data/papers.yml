@@ -1,61 +1,131 @@
-- title: 'Metric-privacy-inspired noise calibration in federated learning: Improving convergence and preventing client inference attacks'
-  authors: Sáinz-Pardo Díaz, J., Athanasiou, A., Jung, K., Palamidessi, C., López García, Á.
-  venue: Knowledge-Based Systems
-  year: 2026
-  selected: true
+# Keep Year in quotes for compatibility with the Scholar CSV.
+- Title: 'Metric-privacy-inspired noise calibration in federated learning: Improving convergence and preventing client inference attacks'
+  Authors: Judith Sáinz-Pardo Díaz, Andreas Athanasiou, Kangsoo Jung, Catuscia Palamidessi, Álvaro López García
+  Publication: Knowledge-Based Systems
+  Year: '2026'
   link: https://doi.org/10.1016/j.knosys.2026.115993
-  summary: We study how the amount of noise added during federated training affects medical image classification and the privacy of participating clients.
-- title: Protection against Source Inference Attacks in Federated Learning
-  authors: Athanasiou, A., Jung, K., Palamidessi, C.
-  venue: ICLR
-  year: 2026
-  selected: true
+- Title: Protection against Source Inference Attacks in Federated Learning
+  Authors: Andreas Athanasiou, Kangsoo Jung, Catuscia Palamidessi
+  Publication: ICLR
+  Year: '2026'
   link: https://proceedings.iclr.cc/paper_files/paper/2026/hash/25e92e33ac8c35fd49f394c37f21b6da-Abstract-Conference.html
-  summary: Can a server tell which participant contributed a particular training example? We study how encoding and shuffling can protect the source.
-- title: 'NeurIPS 2023 Competition: Privacy Preserving Federated Learning Document VQA'
-  authors: Tobaben, M., Souibgui, M. A., Tito, R., Jung, K., et al.
-  venue: Transactions on Machine Learning Research (TMLR)
-  year: 2025
-- title: Mitigating Membership Inference Vulnerability in IFCA
-  authors: Jung, K., Biswas, S., Palamidessi, C.
-  venue: CCS Workshop
-  year: 2025
-- title: 'DocVXQA: Context-Aware Visual Explanations for Document Question Answering'
-  authors: Souibgui, M. A., Choi, C., Barsky, A., Jung, K., Valveny, E., Karatzas, D.
-  venue: ICML
-  year: 2025
-  selected: true
+- Title: 'NeurIPS 2023 Competition: Privacy Preserving Federated Learning Document VQA'
+  Authors: Marlon Tobaben, Mohamed Ali Souibgui, Rubèn Tito, Khanh Nguyen, Raouf Kerkouche, Kangsoo Jung, et al.
+  Publication: Transactions on Machine Learning Research (TMLR)
+  Year: '2025'
+  link: https://openreview.net/forum?id=3HKNwejEEq
+- Title: Mitigating Membership Inference Vulnerability in Iterative Federated Clustering Algorithm
+  Authors: Kangsoo Jung, Sayan Biswas, Catuscia Palamidessi
+  Publication: ARTMAN at ACM CCS
+  Year: '2025'
+  link: https://dblp.org/rec/conf/artman/JungBP25
+- Title: 'DocVXQA: Context-Aware Visual Explanations for Document Question Answering'
+  Authors: Mohamed Ali Souibgui, Changkyu Choi, Andrey Barsky, Kangsoo Jung, Ernest Valveny, Dimosthenis Karatzas
+  Publication: ICML
+  Year: '2025'
   link: https://proceedings.mlr.press/v267/souibgui25a.html
-  summary: We train a document question answering model to highlight the regions that support its answer.
-- title: Privacy-Aware Document Visual Question Answering
-  authors: Tito, R., Nguyen, K., Jung, K., et al.
-  venue: ICDAR
-  year: 2024
-- title: Causal Discovery Under Local Privacy
-  authors: Binkyte, R., Pinzón, C., Jung, K., et al.
-  venue: CLeaR
-  year: 2024
-- title: 'Advancing Personalized Federated Learning: Group Privacy, Fairness, and Beyond'
-  authors: Galli, F., Jung, K., Biswas, S., Palamidessi, C.
-  venue: SN Computer Science
-  year: 2023
-- title: Establishing the Price of Privacy in Federated Data Trading
-  authors: Jung, K., Biswas, S., Palamidessi, C.
-  venue: LNCS
-  year: 2021
-- title: An Adaptive Grid and Incentive Mechanism for Personalized Differentially Private Location Data
-  authors: Jung, K., Park, S.
-  venue: Mobile Information Systems
-  year: 2020
-- title: Sparsity Reduction Technique for Differentially Private Recommendation Systems
-  authors: Kim, T., Jung, K., Park, S.
-  venue: IEICE Transactions
-  year: 2020
-- title: 'PRIVATA: Differentially Private Data Market Framework'
-  authors: Jung, K., Lee, J., Park, S.
-  venue: CIKM
-  year: 2019
-- title: Adaptive Window Size Selection for Differentially Private Data Publishing
-  authors: Jo, G., Jung, K., Park, S.
-  venue: Journal of Advanced Transportation
-  year: 2018
+- Title: 'Poster: Protection against Source Inference Attacks in Federated Learning using Unary Encoding and Shuffling'
+  Authors: Andreas Athanasiou, Kangsoo Jung, Catuscia Palamidessi
+  Publication: ACM CCS
+  Year: '2024'
+  link: https://dblp.org/rec/conf/ccs/AthanasiouJP24
+- Title: Causal Discovery Under Local Privacy
+  Authors: Ruta Binkyte, Carlos Pinzón, Szilvia Lestyan, Kangsoo Jung, Héber Hwang Arcolezi, Catuscia Palamidessi
+  Publication: CLeaR
+  Year: '2024'
+  link: https://dblp.org/rec/conf/clear2/BinkytePLJAP24
+- Title: Privacy-Aware Document Visual Question Answering
+  Authors: Rubèn Tito, Khanh Nguyen, Marlon Tobaben, Raouf Kerkouche, Mohamed Ali Souibgui, Kangsoo Jung, Joonas Jälkö, Vincent Poulain D'Andecy, Aurélie Joseph, Lei Kang, Ernest Valveny, Antti Honkela, Mario Fritz, Dimosthenis Karatzas
+  Publication: ICDAR
+  Year: '2024'
+  link: https://arxiv.org/abs/2312.10108
+- Title: 'Advancing Personalized Federated Learning: Group Privacy, Fairness, and Beyond'
+  Authors: Filippo Galli, Kangsoo Jung, Sayan Biswas, Catuscia Palamidessi, Tommaso Cucinotta
+  Publication: SN Computer Science
+  Year: '2023'
+  link: https://dblp.org/rec/journals/sncs/GalliJBPC23
+- Title: Tight Differential Privacy Guarantees for the Shuffle Model with k-Randomized Response
+  Authors: Sayan Biswas, Kangsoo Jung, Catuscia Palamidessi
+  Publication: FPS
+  Year: '2023'
+  link: https://dblp.org/rec/conf/fps/BiswasJP23
+- Title: Group Privacy for Personalized Federated Learning
+  Authors: Filippo Galli, Sayan Biswas, Kangsoo Jung, Tommaso Cucinotta, Catuscia Palamidessi
+  Publication: ICISSP
+  Year: '2023'
+  link: https://dblp.org/rec/conf/icissp/GalliBJCP23
+- Title: Establishing the Price of Privacy in Federated Data Trading
+  Authors: Kangsoo Jung, Sayan Biswas, Catuscia Palamidessi
+  Publication: Protocols, Strands, and Logic · LNCS
+  Year: '2021'
+  link: https://dblp.org/rec/conf/birthday/JungBP21
+- Title: An Incentive Mechanism for Trading Personal Data in Data Markets
+  Authors: Sayan Biswas, Kangsoo Jung, Catuscia Palamidessi
+  Publication: ICTAC
+  Year: '2021'
+  link: https://dblp.org/rec/conf/ictac/BiswasJP21
+- Title: Sparsity Reduction Technique Using Grouping Method for Matrix Factorization in Differentially Private Recommendation Systems
+  Authors: Taewhan Kim, Kangsoo Jung, Seog Park
+  Publication: IEICE Transactions on Information and Systems
+  Year: '2020'
+  link: https://dblp.org/rec/journals/ieicetd/KimJP20
+- Title: An Adaptive Grid and Incentive Mechanism for Personalized Differentially Private Location Data in the Local Setting
+  Authors: Kangsoo Jung, Seog Park
+  Publication: Mobile Information Systems
+  Year: '2020'
+  link: https://doi.org/10.1155/2020/8898223
+- Title: 'Privacy Bargaining with Fairness: Privacy-Price Negotiation System for Applying Differential Privacy in Data Market Environments'
+  Authors: Kangsoo Jung, Seog Park
+  Publication: IEEE BigData
+  Year: '2019'
+  link: https://dblp.org/rec/conf/bigdataconf/JungP19
+- Title: 'PRIVATA: Differentially Private Data Market Framework using Negotiation-based Pricing Mechanism'
+  Authors: Kangsoo Jung, Junkyu Lee, Kunyoung Park, Seog Park
+  Publication: CIKM
+  Year: '2019'
+  link: https://dblp.org/rec/conf/cikm/JungLPP19
+- Title: 'DRAKO: Differentially pRivate Algorithm to meet K-anonymity for Online portal service'
+  Authors: Kangsoo Jung, Jaewon Kim, Youngjun Kim, Seog Park
+  Publication: IEEE BigData
+  Year: '2018'
+  link: https://dblp.org/rec/conf/bigdataconf/JungKKP18
+- Title: An Adaptive Window Size Selection Method for Differentially Private Data Publishing over Infinite Trajectory Stream
+  Authors: Geonhyoung Jo, Kangsoo Jung, Seog Park
+  Publication: Journal of Advanced Transportation
+  Year: '2018'
+  link: https://doi.org/10.1155/2018/8297678
+- Title: A noise parameter configuration technique to mitigate detour inference attack on differential privacy
+  Authors: Taebo Jung, Kangsoo Jung, Sehwa Park, Seog Park
+  Publication: BigComp
+  Year: '2017'
+  link: https://dblp.org/rec/conf/bigcomp/JungJPP17
+- Title: Collaborative caching techniques for privacy-preserving location-based services in peer-to-peer environments
+  Authors: Kangsoo Jung, Seog Park
+  Publication: IEEE BigData
+  Year: '2017'
+  link: https://dblp.org/rec/conf/bigdataconf/JungP17
+- Title: 'Grayscale access control: Applying differential privacy to access control for Internet of Thing environment'
+  Authors: Kangsoo Jung, Seog Park
+  Publication: ICTC
+  Year: '2017'
+  link: https://dblp.org/rec/conf/ictc/JungP17
+- Title: A game theoretic approach for collaborative caching techniques in privacy preserving location-based services
+  Authors: Kangsoo Jung, Seongyong Jo, Seog Park
+  Publication: BigComp
+  Year: '2015'
+  link: https://dblp.org/rec/conf/bigcomp/JungJP15
+- Title: 'Hiding a Needle in a Haystack: Privacy Preserving Apriori algorithm in MapReduce Framework'
+  Authors: Kangsoo Jung, Sehwa Park, Seog Park
+  Publication: PSBD at CIKM
+  Year: '2014'
+  link: https://dblp.org/rec/conf/cikm/JungPP14
+- Title: A Privacy Preserving Technique to Prevent Sensitive Behavior Exposure in Semantic Location-based Service
+  Authors: Yuna Oh, Kangsoo Jung, Seog Park
+  Publication: KES
+  Year: '2014'
+  link: https://dblp.org/rec/conf/kes/OhJP14
+- Title: A Method of Pre-detecting Privacy Leak in Social Network Service Using Collaborative Filtering
+  Authors: Chungha Kim, Kangsoo Jung, Seog Park
+  Publication: DASFAA Workshops
+  Year: '2013'
+  link: https://dblp.org/rec/conf/dasfaa/KimJP13
